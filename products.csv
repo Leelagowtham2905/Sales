@@ -1,0 +1,51 @@
+ProductID,ProductName,Category,UnitPrice,StockQty
+1,Remote Car,Toys,3206.98,96
+2,Dinner Set,Home & Kitchen,1326.17,95
+3,LED TV,Electronics,1807.42,186
+4,Mixer Grinder,Home & Kitchen,2457.14,76
+5,Cricket Bat,Sports,4751.85,58
+6,Pressure Cooker,Home & Kitchen,3924.89,52
+7,Non-stick Pan,Home & Kitchen,4063.98,195
+8,Smartphone,Electronics,338.6,27
+9,Rice,Groceries,1024.16,60
+10,Shampoo,Beauty,3241.98,42
+11,Face Cream,Beauty,568.18,75
+12,Football,Sports,651.76,109
+13,Lipstick,Beauty,881.34,61
+14,Bluetooth Speaker,Electronics,4650.94,144
+15,Cooking Oil,Groceries,2655.09,106
+16,Perfume,Beauty,1090.06,159
+17,Remote Car,Toys,4471.67,185
+18,Curtains,Home & Kitchen,1977,166
+19,Teddy Bear,Toys,1647.91,116
+20,Water Bottle,Home & Kitchen,2898.63,90
+21,Face Wash,Beauty,4971.34,99
+22,Building Blocks,Toys,2665.63,160
+23,Puzzle,Toys,3440.01,12
+24,Hair Oil,Beauty,3490.7,142
+25,T-Shirt,Clothing,2632.02,71
+26,Jeans,Clothing,2516.14,154
+27,Soap,Beauty,1271.51,17
+28,Pillow Set,Home & Kitchen,1409.81,155
+29,Perfume,Beauty,4606.85,79
+30,Jacket,Clothing,3209.31,72
+31,Sugar,Groceries,919.43,136
+32,Lipstick,Beauty,3600.12,97
+33,Wheat Flour,Groceries,3556.74,144
+34,Badminton Racket,Sports,1863.88,111
+35,Storage Containers,Home & Kitchen,4465.8,54
+36,Laptop,Electronics,2744.21,18
+37,Face Cream,Beauty,2630.48,150
+38,Earphones,Electronics,4550.67,99
+39,Shampoo,Beauty,452.47,91
+40,Yoga Mat,Sports,4360.37,68
+41,Teddy Bear,Toys,4794.89,139
+42,Pulses,Groceries,1771.18,103
+43,Saree,Clothing,40.71,78
+44,Action Figure,Toys,905.57,59
+45,Tennis Ball Pack,Sports,1169.34,22
+46,Curtains,Home & Kitchen,3750.4,164
+47,Building Blocks,Toys,4186.6,199
+48,Dinner Set,Home & Kitchen,1020.48,31
+49,Tea,Groceries,1158.56,28
+50,LED TV,Electronics,1917.98,118

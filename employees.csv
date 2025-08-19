@@ -1,0 +1,51 @@
+EmployeeID,EmployeeName,Salary,WorkCategory,FloorAssigned,ShiftStart,ShiftEnd,AdminID
+1,Isabella Miller,43278.49,Stock Manager,Floor 2,09:00:00,17:00:00,3
+2,Sophia Jones,20441.73,Sales Associate,Floor 3,13:00:00,21:00:00,10
+3,Ava Williams,29847.25,Sales Associate,Floor 3,09:00:00,17:00:00,6
+4,Noah Miller,36633.85,Floor Staff,Floor 2,13:00:00,21:00:00,2
+5,Liam Brown,33895.55,Floor Staff,Floor 3,09:00:00,17:00:00,7
+6,Liam Jones,39769.54,Sales Associate,Floor 3,13:00:00,21:00:00,7
+7,Isabella Brown,22473.39,Stock Manager,Floor 1,09:00:00,17:00:00,3
+8,Liam Miller,35860.34,Stock Manager,Floor 2,13:00:00,21:00:00,8
+9,John Miller,38437.84,Cashier,Floor 3,09:00:00,17:00:00,1
+10,Sophia Brown,46378.93,Sales Associate,Floor 1,13:00:00,21:00:00,8
+11,Ethan Johnson,37088.09,Cashier,Floor 3,09:00:00,17:00:00,4
+12,Isabella Smith,16344.1,Stock Manager,Floor 1,13:00:00,21:00:00,9
+13,James Johnson,30955.3,Floor Staff,Floor 3,09:00:00,17:00:00,5
+14,Emma Brown,16160.75,Cashier,Floor 1,13:00:00,21:00:00,2
+15,Emma Davis,31640.26,Sales Associate,Floor 3,09:00:00,17:00:00,3
+16,Ava Williams,25724.38,Floor Staff,Floor 1,13:00:00,21:00:00,3
+17,Sophia Johnson,29965.39,Cashier,Floor 1,09:00:00,17:00:00,5
+18,James Garcia,25845.11,Sales Associate,Floor 1,13:00:00,21:00:00,2
+19,Emma Garcia,45467.37,Floor Staff,Floor 2,09:00:00,17:00:00,7
+20,Noah Williams,41842.88,Stock Manager,Floor 1,13:00:00,21:00:00,9
+21,John Garcia,30088.87,Sales Associate,Floor 2,09:00:00,17:00:00,4
+22,Emma Garcia,38418.88,Floor Staff,Floor 1,13:00:00,21:00:00,7
+23,Isabella Johnson,47555.95,Stock Manager,Floor 2,09:00:00,17:00:00,8
+24,Sophia Williams,21749.58,Floor Staff,Floor 1,13:00:00,21:00:00,10
+25,Emma Jones,39285.51,Sales Associate,Floor 3,09:00:00,17:00:00,8
+26,Isabella Davis,30592.36,Cashier,Floor 2,13:00:00,21:00:00,7
+27,Olivia Miller,18464.58,Sales Associate,Floor 2,09:00:00,17:00:00,6
+28,Noah Jones,27365.07,Sales Associate,Floor 2,13:00:00,21:00:00,7
+29,John Garcia,49335.14,Sales Associate,Floor 2,09:00:00,17:00:00,10
+30,Emma Brown,27252.31,Stock Manager,Floor 2,13:00:00,21:00:00,10
+31,Noah Davis,33891.67,Stock Manager,Floor 3,09:00:00,17:00:00,1
+32,Noah Davis,29624.3,Cashier,Floor 2,13:00:00,21:00:00,2
+33,Liam Smith,15962.74,Cashier,Floor 1,09:00:00,17:00:00,10
+34,Sophia Brown,33846.6,Sales Associate,Floor 3,13:00:00,21:00:00,8
+35,Liam Smith,49642.6,Sales Associate,Floor 1,09:00:00,17:00:00,8
+36,Liam Jones,16985.09,Floor Staff,Floor 1,13:00:00,21:00:00,10
+37,Noah Garcia,29086.91,Stock Manager,Floor 2,09:00:00,17:00:00,8
+38,Sophia Johnson,44648.18,Floor Staff,Floor 3,13:00:00,21:00:00,1
+39,Emma Jones,36037.25,Floor Staff,Floor 1,09:00:00,17:00:00,6
+40,Noah Miller,30827.95,Sales Associate,Floor 3,13:00:00,21:00:00,2
+41,Noah Williams,28540.63,Cashier,Floor 1,09:00:00,17:00:00,2
+42,Liam Garcia,16101.9,Cashier,Floor 3,13:00:00,21:00:00,8
+43,John Williams,22620.07,Stock Manager,Floor 1,09:00:00,17:00:00,6
+44,James Williams,37058.48,Stock Manager,Floor 2,13:00:00,21:00:00,1
+45,Sophia Brown,35859.19,Stock Manager,Floor 1,09:00:00,17:00:00,1
+46,Emma Miller,49804.37,Sales Associate,Floor 3,13:00:00,21:00:00,6
+47,John Brown,29128.86,Stock Manager,Floor 1,09:00:00,17:00:00,10
+48,Ethan Davis,43101.19,Cashier,Floor 2,13:00:00,21:00:00,6
+49,Noah Miller,43393.38,Cashier,Floor 3,09:00:00,17:00:00,1
+50,Isabella Miller,19936.33,Floor Staff,Floor 3,13:00:00,21:00:00,3
